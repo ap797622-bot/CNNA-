@@ -1,2 +1,1 @@
-# CNNA
-redes-labs
+# ccna-redes-labs
