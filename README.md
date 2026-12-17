@@ -1,2 +1,2 @@
-# ccna
+# CCNA
 redes-labs
